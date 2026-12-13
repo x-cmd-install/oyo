@@ -48,12 +48,12 @@ Total: **127,411** lines of code across **143** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 13 | 38 | 0 | 3 | 0 | 53 |
-| 90d | 2026-09-13 | 13 | 40 | 0 | 4 | 0 | 55 |
-| last180d | 2026-06-15 | 33 | 60 | 0 | 8 | 0 | 151 |
-| 360d | 2025-12-17 | 66 | 165 | 0 | 17 | 0 | 324 |
-| last720d | 2024-12-22 | 66 | 165 | 0 | 17 | 0 | 325 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 13 | 38 | 0 | 3 | 0 | 53 |
+| 90d | 2026-09-14 | 13 | 40 | 0 | 4 | 0 | 55 |
+| last180d | 2026-06-16 | 32 | 59 | 0 | 7 | 0 | 147 |
+| 360d | 2025-12-18 | 66 | 165 | 0 | 17 | 0 | 281 |
+| last720d | 2024-12-23 | 66 | 165 | 0 | 17 | 0 | 325 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for oyo lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:47:15Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:18:33Z._
