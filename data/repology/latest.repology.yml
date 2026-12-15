@@ -53,7 +53,7 @@
   binname: oyo
   visiblename: textproc/oyo
   version: 0.1.72
-  origversion: null
+  origversion: 0.1.72_1
   status: newest
   summary: Step-through diff viewer
   maintainers:
