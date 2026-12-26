@@ -14,11 +14,11 @@ x install oyo
 
 ## Code insight
 
-Total: **127,411** lines of code across **143** files in the top 5 languages.
+Total: **129,596** lines of code across **145** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 113,789 | 1,420 | 8,691 | 86 |
+| Rust | 115,974 | 1,443 | 8,840 | 88 |
 | Json | 11,754 | 0 | 0 | 37 |
 | JavaScript | 545 | 42 | 65 | 13 |
 | Css | 488 | 60 | 42 | 2 |
@@ -33,27 +33,27 @@ Total: **127,411** lines of code across **143** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.72` (2026-11-07)
-- **Last commit**: 2026-11-07
+- **Last commit**: 2026-12-25
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 371 · **Forks**: 11 · **Open issues**: 17 · **Contributors**: 8
+- **Stars**: 372 · **Forks**: 11 · **Open issues**: 17 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 165 · **Open PRs**: 2 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 325
+- **Releases**: 66 · **Merged PRs**: 169 · **Open PRs**: 2 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 341
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 11 | 33 | 2 | 0 | 0 | 45 |
-| 90d | 2026-09-26 | 13 | 38 | 2 | 4 | 0 | 53 |
-| last180d | 2026-06-28 | 30 | 54 | 2 | 7 | 0 | 144 |
-| 360d | 2025-12-30 | 50 | 129 | 2 | 17 | 0 | 241 |
-| last720d | 2025-01-04 | 66 | 165 | 2 | 17 | 0 | 325 |
+| 30d | 2026-11-26 | 0 | 4 | 2 | 0 | 0 | 14 |
+| last60d | 2026-10-27 | 10 | 37 | 2 | 0 | 0 | 59 |
+| 90d | 2026-09-27 | 13 | 42 | 2 | 4 | 0 | 67 |
+| last180d | 2026-06-29 | 30 | 58 | 2 | 7 | 0 | 158 |
+| 360d | 2025-12-31 | 49 | 133 | 2 | 17 | 0 | 255 |
+| last720d | 2025-01-05 | 66 | 169 | 2 | 17 | 0 | 341 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for oyo lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:49:23Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:08Z._
