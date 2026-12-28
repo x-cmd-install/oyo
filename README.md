@@ -14,11 +14,11 @@ x install oyo
 
 ## Code insight
 
-Total: **130,311** lines of code across **146** files in the top 5 languages.
+Total: **131,123** lines of code across **146** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 116,689 | 1,449 | 8,908 | 89 |
+| Rust | 117,501 | 1,470 | 8,948 | 89 |
 | Json | 11,754 | 0 | 0 | 37 |
 | JavaScript | 545 | 42 | 65 | 13 |
 | Css | 488 | 60 | 42 | 2 |
@@ -32,8 +32,8 @@ Total: **130,311** lines of code across **146** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.72` (2026-11-07)
-- **Last commit**: 2026-12-26
+- **Latest**: `v0.1.73` (2026-12-27)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 4
 
 ## Popularity
@@ -42,27 +42,35 @@ Total: **130,311** lines of code across **146** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 173 · **Open PRs**: 1 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 345
+- **Releases**: 67 · **Merged PRs**: 176 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 349
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 8 | 1 | 0 | 0 | 18 |
-| last60d | 2026-10-28 | 10 | 39 | 1 | 0 | 0 | 50 |
-| 90d | 2026-09-28 | 13 | 46 | 1 | 4 | 0 | 71 |
-| last180d | 2026-06-30 | 30 | 62 | 1 | 7 | 0 | 135 |
-| 360d | 2026-01-01 | 49 | 136 | 1 | 17 | 0 | 236 |
-| last720d | 2025-01-06 | 66 | 173 | 1 | 17 | 0 | 345 |
+| 30d | 2026-11-28 | 1 | 11 | 0 | 0 | 0 | 22 |
+| last60d | 2026-10-29 | 10 | 41 | 0 | 0 | 0 | 54 |
+| 90d | 2026-09-29 | 14 | 49 | 0 | 4 | 0 | 75 |
+| last180d | 2026-07-01 | 31 | 65 | 0 | 7 | 0 | 139 |
+| 360d | 2026-01-02 | 49 | 135 | 0 | 17 | 0 | 240 |
+| last720d | 2025-01-07 | 67 | 176 | 0 | 17 | 0 | 349 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [oy-aarch64-apple-darwin.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.72/oy-aarch64-apple-darwin.tar.gz) | 8.6 MiB | `native/darwin/arm64` |
-| [oy-aarch64-unknown-linux-gnu.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.72/oy-aarch64-unknown-linux-gnu.tar.gz) | 9.4 MiB | `native/linux/arm64/glibc` |
-| [oy-x86_64-apple-darwin.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.72/oy-x86_64-apple-darwin.tar.gz) | 9.1 MiB | `native/darwin/x64` |
-| [oy-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.72/oy-x86_64-unknown-linux-gnu.tar.gz) | 9.8 MiB | `native/linux/x64/glibc` |
+| [oy-aarch64-apple-darwin.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-aarch64-apple-darwin.tar.gz) | 8.6 MiB | `native/darwin/arm64` |
+| [oy-aarch64-unknown-linux-gnu.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-aarch64-unknown-linux-gnu.tar.gz) | 9.4 MiB | `native/linux/arm64/glibc` |
+| [oy-x86_64-apple-darwin.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-x86_64-apple-darwin.tar.gz) | 9.0 MiB | `native/darwin/x64` |
+| [oy-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-x86_64-unknown-linux-gnu.tar.gz) | 9.8 MiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/oyo). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Alpine edge | `0.1.37` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +81,4 @@ Install metadata for oyo lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:36:22Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:06:17Z._
