@@ -64,9 +64,9 @@
   srcname: oyo
   binname: oyo
   visiblename: oyo
-  version: 0.1.72
-  origversion: 0.1.72-1
-  status: outdated
+  version: 0.1.73
+  origversion: 0.1.73-1
+  status: newest
   summary: 'A diff viewer that works two ways: step through changes or review a classic scrollable diff'
   maintainers:
     - dominiquini@aur
@@ -76,9 +76,9 @@
   srcname: oyo-bin
   binname: oyo-bin
   visiblename: oyo-bin
-  version: 0.1.72
-  origversion: 0.1.72-1
-  status: outdated
+  version: 0.1.73
+  origversion: 0.1.73-1
+  status: newest
   summary: 'A diff viewer that works two ways: step through changes or review a classic scrollable diff'
   maintainers:
     - dominiquini@aur
