@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8986569,
       "digest": "sha256:be80e1fb2692c5a87f2f5d7aaf29c39af8ef0e6d34006795f787955d51fbde30",
-      "download_count": 22,
+      "download_count": 25,
       "created_at": "2026-12-27T21:54:34Z",
       "updated_at": "2026-12-27T21:54:36Z",
       "browser_download_url": "https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9882577,
       "digest": "sha256:7d83d09f69ef09b2e863c03fc015b2e950a0e00b41b77549e50ee0ac2e374f0c",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-27T21:54:34Z",
       "updated_at": "2026-12-27T21:54:36Z",
       "browser_download_url": "https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9385338,
       "digest": "sha256:d32d895e464e5e9b2b4fa3df9c073909aba3663addf359ec0aea7587b3cfe977",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-27T21:54:34Z",
       "updated_at": "2026-12-27T21:54:50Z",
       "browser_download_url": "https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-x86_64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10293974,
       "digest": "sha256:289e2ec024a071accadfc3b6b5e64fb0d902a1454fd01a5410b869efb69f7ff1",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-27T21:54:34Z",
       "updated_at": "2026-12-27T21:54:49Z",
       "browser_download_url": "https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-x86_64-unknown-linux-gnu.tar.gz"
