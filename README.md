@@ -48,12 +48,12 @@ Total: **131,123** lines of code across **146** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 11 | 0 | 0 | 0 | 22 |
-| last60d | 2026-10-30 | 10 | 41 | 0 | 0 | 0 | 54 |
-| 90d | 2026-09-30 | 14 | 49 | 0 | 4 | 0 | 75 |
-| last180d | 2026-07-02 | 31 | 65 | 0 | 7 | 0 | 139 |
-| 360d | 2026-01-03 | 48 | 131 | 0 | 17 | 0 | 240 |
-| last720d | 2025-01-08 | 67 | 176 | 0 | 17 | 0 | 349 |
+| 30d | 2026-11-30 | 1 | 11 | 0 | 0 | 0 | 22 |
+| last60d | 2026-10-31 | 10 | 41 | 0 | 0 | 0 | 54 |
+| 90d | 2026-10-01 | 14 | 49 | 0 | 4 | 0 | 75 |
+| last180d | 2026-07-03 | 31 | 65 | 0 | 7 | 0 | 139 |
+| 360d | 2026-01-04 | 47 | 125 | 0 | 17 | 0 | 240 |
+| last720d | 2025-01-09 | 67 | 176 | 0 | 17 | 0 | 349 |
 
 ## Release assets
 
@@ -64,14 +64,6 @@ Total: **131,123** lines of code across **146** files in the top 5 languages.
 | [oy-x86_64-apple-darwin.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-x86_64-apple-darwin.tar.gz) | 9.0 MiB | `native/darwin/x64` |
 | [oy-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ahkohd/oyo/releases/download/v0.1.73/oy-x86_64-unknown-linux-gnu.tar.gz) | 9.8 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/oyo). **4** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Alpine edge | `0.1.37` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for oyo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oyo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +73,4 @@ Install metadata for oyo lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:57:32Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:39Z._
